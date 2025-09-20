@@ -1,0 +1,58 @@
+body {
+  height: 300px;
+  width: 500px;
+}
+
+.y66 {
+  height: 200px;
+  width: 200px;
+  background-color: burlywood;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+/* width */
+.y66::-webkit-scrollbar {
+  width: 30px;
+}
+
+/* Track */
+.y66::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+/* Handle */
+.y66::-webkit-scrollbar-thumb {
+  background: #6ae5f5;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+.y66::-webkit-scrollbar-thumb:hover {
+  background: #000000;
+}
+.w22 {
+  overflow: hidden;
+  display: block;
+  white-space: nowrap;
+  border: 1px solid black;
+  text-overflow: ellipsis;
+}
+li {
+  list-style-type: none;
+  margin-top: 5px;
+  color: rgb(0, 0, 0);
+}
+.fa-solid,
+.fa-brands {
+  font-size: 40px;
+  color: rgb(0, 0, 0);
+}
+.fa-solid,
+.fa-brands {
+  font-size: 30px;
+  color: rgb(0, 243, 73);
+}
+pre {
+  color: burlywood;
+}
